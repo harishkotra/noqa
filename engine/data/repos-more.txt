@@ -1,0 +1,8 @@
+apache/airflow
+huggingface/transformers
+apache/superset
+getsentry/sentry
+celery/celery
+scrapy/scrapy
+sqlalchemy/sqlalchemy
+langchain-ai/langchain

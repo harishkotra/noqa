@@ -1,0 +1,26 @@
+[project]
+name = "noqa-engine"
+version = "0.1.0"
+description = "Ecosystem-wide suppression analysis for linters. Evidence collection, context packing and verification."
+requires-python = ">=3.10"
+dependencies = [
+  "openai>=1.40",
+  "tiktoken>=0.7",
+  "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+noqascan = "noqa_engine.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["noqa_engine*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

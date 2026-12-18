@@ -1,0 +1,14 @@
+astral-sh/ruff
+pandas-dev/pandas
+django/django
+matplotlib/matplotlib
+scikit-learn/scikit-learn
+pytest-dev/pytest
+fastapi/fastapi
+pydantic/pydantic
+pallets/flask
+psf/requests
+python/mypy
+sphinx-doc/sphinx
+dask/dask
+bokeh/bokeh
